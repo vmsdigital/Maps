@@ -1,0 +1,6 @@
+{
+  "name": "Parque Central 3D — Prévia de Validação",
+  "description": "Prévia privada de validação do entorno real em Google Maps 3D fotorrealista (HYBRID) para o Motiró Parque Central, Santo André, SP.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
